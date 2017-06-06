@@ -1,3 +1,1 @@
-- Profile small and medium
-  - Vary parameters / nvprofi setup.
-  - Try getting a normal CPU profile
+- asdf
